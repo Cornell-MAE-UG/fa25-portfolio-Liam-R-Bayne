@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" font-family="Merriweather, Georgia, serif">
+<rect width="900" height="900" fill="#3a3f58"/>
+<g fill="#f7f8fa"><rect x="190" y="120" width="520" height="660" rx="14"/></g>
+<g fill="#c9cddb"><rect x="250" y="190" width="250" height="26" rx="6" fill="#3a3f58"/><rect x="250" y="260" width="400" height="18" rx="6"/><rect x="250" y="300" width="400" height="18" rx="6"/><rect x="250" y="340" width="300" height="18" rx="6"/>
+<rect x="250" y="620" width="400" height="18" rx="6"/><rect x="250" y="660" width="400" height="18" rx="6"/><rect x="250" y="700" width="240" height="18" rx="6"/></g>
+<rect x="232" y="400" width="436" height="176" rx="8" fill="#fbe9e7" stroke="#b23a3a" stroke-width="7" stroke-dasharray="20 13"/>
+<text x="450" y="518" font-size="92" font-weight="700" text-anchor="middle" fill="#b23a3a">MCAS</text>
+<path d="M256 488H644" stroke="#b23a3a" stroke-width="9"/>
+</svg>
