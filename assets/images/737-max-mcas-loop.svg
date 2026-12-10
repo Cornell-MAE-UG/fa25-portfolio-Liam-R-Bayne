@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" font-family="Open Sans, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3a3f58"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b23a3a"/></marker></defs>
+<rect width="1200" height="820" fill="#f7f8fa"/>
+<g font-size="27" text-anchor="middle" fill="#222">
+<rect x="40" y="60" width="300" height="130" rx="10" fill="#fbe9e7" stroke="#b23a3a" stroke-width="4"/><text x="190" y="115" font-weight="700">AOA sensor 1</text><text x="190" y="155">fails, reads too high</text>
+<rect x="40" y="250" width="300" height="130" rx="10" fill="#fff" stroke="#9aa0b4" stroke-width="3" stroke-dasharray="10 8"/><text x="190" y="305" font-weight="700" fill="#666c82">AOA sensor 2</text><text x="190" y="345" fill="#666c82">correct, but not used</text>
+<rect x="470" y="60" width="280" height="130" rx="10" fill="#3a3f58"/><text x="610" y="115" font-weight="700" fill="#fff">MCAS</text><text x="610" y="155" fill="#fff">acts on one sensor</text>
+<rect x="880" y="60" width="280" height="130" rx="10" fill="#fff" stroke="#3a3f58" stroke-width="3"/><text x="1020" y="115" font-weight="700">Stabilizer moves</text><text x="1020" y="155">nose goes down</text>
+<rect x="880" y="330" width="280" height="130" rx="10" fill="#fff" stroke="#3a3f58" stroke-width="3"/><text x="1020" y="385" font-weight="700">Pilot trims</text><text x="1020" y="425">nose back up</text>
+<path d="M340 125H462" stroke="#b23a3a" stroke-width="5" marker-end="url(#r)"/>
+<path d="M750 125H872" stroke="#3a3f58" stroke-width="5" marker-end="url(#a)"/>
+<path d="M1020 190V322" stroke="#3a3f58" stroke-width="5" marker-end="url(#a)"/>
+<path d="M880 395H610V198" fill="none" stroke="#b23a3a" stroke-width="5" marker-end="url(#r)"/>
+<text x="742" y="375" fill="#b23a3a" font-weight="700">5 seconds later</text><text x="742" y="435" fill="#b23a3a">no limit on repeats</text>
+</g>
+<g font-size="26" fill="#222"><rect x="40" y="530" width="1120" height="240" rx="10" fill="#fff" stroke="#d5d8e2" stroke-width="2"/>
+<text x="75" y="582" font-weight="700" font-size="28">Meanwhile, in the cockpit</text>
+<text x="75" y="632">The same bad reading also sets off the stick shaker and disagreeing</text><text x="75" y="668">airspeed and altitude warnings.</text>
+<text x="75" y="722" fill="#b23a3a" font-weight="700">Before the first crash, pilots had not been told that MCAS existed.</text></g>
+</svg>
