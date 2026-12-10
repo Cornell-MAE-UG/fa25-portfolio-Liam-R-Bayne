@@ -1,6 +1,6 @@
 ---
 layout: default
-title: <Your Name> - Portfolio
+title: Liam Bayne - Portfolio
 permalink: /projects/
 ---
 
